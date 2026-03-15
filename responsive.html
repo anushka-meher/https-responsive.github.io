@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>My College</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+}
+
+/* Header */
+header{
+background:#2c3e50;
+color:white;
+padding:20px;
+text-align:center;
+}
+
+/* Navigation */
+nav{
+background:#34495e;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+}
+
+nav a{
+color:white;
+padding:14px 20px;
+text-decoration:none;
+display:block;
+}
+
+nav a:hover{
+background:#1abc9c;
+}
+
+/* Main Section */
+.container{
+display:flex;
+flex-wrap:wrap;
+padding:20px;
+}
+
+.box{
+flex:1;
+min-width:250px;
+margin:10px;
+padding:20px;
+background:#ecf0f1;
+border-radius:10px;
+}
+
+/* Footer */
+footer{
+background:#2c3e50;
+color:white;
+text-align:center;
+padding:10px;
+}
+
+/* Responsive */
+@media(max-width:768px){
+nav{
+flex-direction:column;
+text-align:center;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>V.B.V Polytechnic</h1>
+<p>Welcome to Our College Website</p>
+</header>
+
+<nav>
+<a href="#">Home</a>
+<a href="#">About</a>
+<a href="#">Departments</a>
+<a href="#">Admissions</a>
+<a href="#">Contact</a>
+</nav>
+
+<div class="container">
+
+<div class="box">
+<h2>About Our College</h2>
+<p>Our college provides quality education in engineering, technology and management with modern facilities and experienced faculty.</p>
+</div>
+
+<div class="box">
+<h2>Departments</h2>
+<ul>
+<li>Computer Engineering</li>
+<li>Mechanical Engineering</li>
+<li>Electrical Engineering</li>
+<li>Civil Engineering</li>
+</ul>
+</div>
+
+<div class="box">
+<h2>Facilities</h2>
+<p>Library, Computer Labs, Sports Ground, Hostel, and Smart Classrooms are available for students.</p>
+</div>
+
+</div>
+
+<footer>
+<p>© 2026 ABC College | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
